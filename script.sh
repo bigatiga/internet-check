@@ -5,3 +5,7 @@ echo "работает"
 else
 echo "не работает"
 fi
+df -h
+lsblk -f
+sudo smartctl -h /dev/sda2
+ncdu /
